@@ -6,7 +6,7 @@
 - S1: original inventory, artist distribution/concentration and Grammy ceremony-year summaries. Ceremony year is not release year.
 - S2: original validated sheet plus MDD slopes, predictions at 8/9 tokens, complete conditional/slope comparisons, combined line exclusions and sensitivity summaries. Artist and year models includes verified artist-balanced additive M1 omnibus tests and Rap–Pop contrasts; Aggregation models includes the specified single-song influence diagnostic and estimator-specific MHD tests. These are sensitivity/diagnostic rows, not replacements for primary results.
 - S3: original raw pairwise comparisons and correlations, unchanged.
-- S4: exactly two aggregate sheets: first-human genre assessment and three-category human agreement/assessment notes.
+- S4: exactly two aggregate sheets: genre-level assessment based on the first annotator’s original judgments and three-category inter-annotator agreement.
 
 Primary MDD uses genre-by-length interaction; M1 common-slope contrasts are a separate summary. MHD additive is the designated primary specification, without claiming uniformly absent interaction. Equal eligible-line outcomes and all-nonempty-line length remain canonical. Pooling, eligible-line covariates, artist balancing and ceremony-year adjustment are sensitivity analyses. Diagnostic omission of 7.7.1 does not remove it from any canonical input: original source and analytical files have identical line breaks, but source transcription accuracy is unverified.
 
