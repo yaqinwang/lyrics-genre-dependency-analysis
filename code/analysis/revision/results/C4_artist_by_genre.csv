@@ -1,0 +1,244 @@
+primary_artist,genre,songs,total_artist_songs,total_weight
+21 Savage,rap,1,1,1
+Adele,pop,9,9,1
+Alabama Shakes,rock,1,1,1
+Anderson .Paak,rap,1,1,1
+Anthony Brown & group therAPy,gospel,1,1,1
+Ariana Grande,pop,2,2,1
+Ashley McBryde,country,1,1,1
+Baby Keem,rap,1,1,1
+Beck,rock,3,3,1
+Beenie Man,reggae,1,1,1
+Beres Hammond,reggae,3,3,1
+Beyoncé,pop,1,10,0.10000000000000001
+Beyoncé,r&b,8,10,0.80000000000000004
+Beyoncé,country,1,10,0.10000000000000001
+Big Thief,rock,1,1,1
+Billie Eilish,pop,4,4,1
+Black Sabbath,rock,1,1,1
+Bloody Civilian,reggae,1,1,1
+Brandi Carlile,pop,1,2,0.5
+Brandi Carlile,rock,1,2,0.5
+Brandy Clark,country,1,1,1
+Brittany Howard,rock,2,2,1
+Bruno Mars,pop,4,8,0.5
+Bruno Mars,r&b,4,8,0.5
+Buju Banton,reggae,7,7,1
+Cage the Elephant,rock,4,4,1
+Cardi B,rap,5,5,1
+Carrie Underwood,country,4,4,1
+CeCe Winans,gospel,7,7,1
+Chance the Rapper,rap,6,6,1
+Chappell Roan,pop,1,1,1
+Charli xcx,pop,1,1,1
+Childish Gambino,rap,1,1,1
+Chris Brown,r&b,2,2,1
+Chris Cornell,rock,2,2,1
+Chris Stapleton,country,11,11,1
+Coco Jones,r&b,2,2,1
+Cody Johnson,country,1,1,1
+Cordae,rap,1,1,1
+D'Angelo and The Vanguard,r&b,5,5,1
+DJ Khaled,rap,1,1,1
+DMX,rap,1,1,1
+DOE,gospel,1,1,1
+DaBaby,rap,2,2,1
+Daft Punk,pop,1,1,1
+Damian Marley,reggae,5,5,1
+Dan + Shay,country,2,2,1
+Daniel Caesar,r&b,1,2,0.5
+Daniel Caesar,reggae,1,2,0.5
+Dante Bowe,gospel,2,2,1
+Darius Rucker,country,1,1,1
+David Bowie,rock,3,3,1
+Doja Cat,pop,3,4,0.75
+Doja Cat,rap,1,4,0.25
+Drake,rap,9,9,1
+Dua Lipa,pop,1,1,1
+Ed Sheeran,pop,5,5,1
+Elevation Worship,gospel,1,1,1
+Ella Mai,r&b,1,1,1
+Emily King,r&b,1,1,1
+Eminem,rap,8,8,1
+Eric Church,country,1,1,1
+Erica Campbell,gospel,4,4,1
+Etana,reggae,1,1,1
+Fiona Apple,rock,1,1,1
+Foo Fighters,rock,3,3,1
+Francesca Battistelli,gospel,1,1,1
+Frank Ocean,r&b,5,5,1
+Future,rap,2,2,1
+GIVĒON,r&b,1,1,1
+Gary Clark Jr.,rock,1,1,1
+Glen Campbell,country,1,1,1
+GloRilla,rap,1,1,1
+Gloria Gaynor,gospel,1,1,1
+Gotye,pop,1,1,1
+Gramps Morgan,reggae,1,1,1
+Green Day,rock,1,1,1
+Greta Van Fleet,rock,7,7,1
+Gunna,rap,1,1,1
+H.E.R.,r&b,8,8,1
+Halestorm,rock,1,1,1
+Halle,r&b,1,1,1
+Harry Styles,pop,2,2,1
+High on Fire,rock,1,1,1
+Hillary Scott & The Scott Family,gospel,4,4,1
+IDLES,rock,1,1,1
+Imagine Dragons,rock,1,1,1
+Ingrid Andress,country,1,1,1
+Israel & New Breed,gospel,1,1,1
+J. Cole,rap,1,1,1
+JAY-Z,rap,5,5,1
+Jack Harlow,rap,1,1,1
+Jay Rock,rap,1,1,1
+Jazmine Sullivan,r&b,2,2,1
+Jelly Roll,country,1,1,1
+Jesse Royal,reggae,1,1,1
+Jessie Reyez,reggae,1,1,1
+Jimmy Cliff,reggae,4,4,1
+Joey + Rory,gospel,3,3,1
+Jonathan McReynolds,gospel,1,1,1
+Julian Marley,reggae,2,2,1
+Justin Bieber,pop,2,2,1
+Justin Timberlake,r&b,1,1,1
+KALEO,rock,1,1,1
+Kabaka Pyramid,reggae,2,2,1
+Kacey Musgraves,country,12,13,0.92307692307692313
+Kacey Musgraves,reggae,1,13,0.076923076923076927
+Kanye West,rap,3,3,1
+Kehlani,r&b,1,1,1
+Kelly Clarkson,pop,3,3,1
+Kendrick Lamar,rap,13,13,1
+Khalia,reggae,1,1,1
+Killer Mike,rap,1,1,1
+Kings of Leon,rock,1,1,1
+Kirk Franklin,gospel,9,9,1
+Koryn Hawthorne,gospel,1,1,1
+Lady Gaga,pop,4,4,1
+Lauren Daigle,gospel,4,4,1
+Lecrae,gospel,3,3,1
+Led Zeppelin,rock,1,1,1
+Leon Bridges,r&b,1,1,1
+Leonard Cohen,rock,2,2,1
+Lil Baby,rap,1,1,1
+Lil Uzi Vert,rap,1,1,1
+Little Big Town,country,3,3,1
+Lizzo,pop,2,2,1
+Lorde,pop,1,1,1
+Lucky Daye,r&b,1,1,1
+Luke Combs,country,1,1,1
+Macklemore,rap,4,4,1
+Mammoth WVH,rock,1,1,1
+Mandisa,gospel,4,4,1
+Maren Morris,country,4,4,1
+Mark Ronson,pop,1,1,1
+Mary J. Blige,r&b,1,1,1
+Mary Mary,gospel,1,1,1
+Mastodon,rock,1,1,1
+Maxi Priest,reggae,1,1,1
+Maxwell,r&b,1,1,1
+Megadeth,rock,5,5,1
+Megan Thee Stallion,rap,1,1,1
+Melvin Crispell III,gospel,2,2,1
+Mickey Guyton,country,1,1,1
+Miguel,r&b,1,1,1
+Miley Cyrus,pop,1,1,1
+Miranda Lambert,country,8,8,1
+Morgan Heritage,reggae,5,5,1
+Morgan Wallen,country,1,1,1
+Muni Long,r&b,2,2,1
+Muse,rock,4,4,1
+Nicki Minaj,rap,1,1,1
+Nipsey Hussle,rap,1,1,1
+Old Dominion,country,1,1,1
+Olivia Rodrigo,pop,2,3,0.66666666666666663
+Olivia Rodrigo,rock,1,3,0.33333333333333331
+Original Koffee,reggae,2,2,1
+Ozzy Osbourne,rock,1,1,1
+PJ Morton,gospel,1,4,0.25
+PJ Morton,r&b,3,4,0.75
+Paul McCartney,rock,1,1,1
+Pearl Jam,rock,1,1,1
+Pentatonix,country,1,1,1
+Phoebe Bridgers,rock,1,1,1
+Portugal. The Man,pop,1,1,1
+Post Malone,country,1,1,1
+Protoje,reggae,1,1,1
+Queens of the Stone Age,rock,1,1,1
+Rapsody,rap,1,1,1
+Red Hot Chili Peppers,rock,1,1,1
+Rick Ross,rap,1,1,1
+Ricky Dillard,gospel,1,1,1
+Rihanna,r&b,3,3,1
+Robert Glasper,r&b,2,2,1
+Robert Glasper Experiment,r&b,1,1,1
+Roddy Ricch,rap,1,1,1
+Rodney Jerkins,gospel,1,1,1
+SOJA,reggae,1,1,1
+SZA,r&b,3,3,1
+Sabrina Carpenter,pop,1,1,1
+Sam Smith,pop,4,4,1
+Saweetie,rap,1,1,1
+Sean Paul,reggae,6,6,1
+Shaboozey,country,1,1,1
+Shaggy,reggae,1,1,1
+Silk Sonic,r&b,1,1,1
+Skip Marley,r&b,1,2,0.5
+Skip Marley,reggae,1,2,0.5
+Smokie Norful,gospel,1,1,1
+Snoop Lion,reggae,3,3,1
+Solange,r&b,1,1,1
+St. Vincent,rock,2,2,1
+Stanley Brown,gospel,1,1,1
+Steel Pulse,reggae,2,2,1
+Stephen Marley,reggae,5,5,1
+Steve Lacy,pop,1,1,1
+Sting,reggae,4,4,1
+Sturgill Simpson,country,5,5,1
+Tame Impala,rock,1,1,1
+Tamela Mann,gospel,1,1,1
+Tanya Tucker,country,1,1,1
+Tasha Cobbs Leonard,gospel,1,1,1
+Taylor Swift,pop,7,8,0.875
+Taylor Swift,country,1,8,0.125
+Tems,r&b,1,1,1
+The 1975,rock,1,1,1
+The Band Perry,country,1,1,1
+The Beatles,rock,1,1,1
+The Black Keys,rock,6,6,1
+The Carters,r&b,4,4,1
+The Civil Wars,country,1,1,1
+The Highwomen,country,1,1,1
+The Wailers,reggae,1,1,1
+The War on Drugs,rock,5,5,1
+The Weeknd,r&b,8,8,1
+Thomas Rhett,country,1,1,1
+Tiana Major9,r&b,1,1,1
+Tim McGraw,country,1,1,1
+TobyMac,gospel,7,7,1
+Toni Braxton,r&b,3,3,1
+Tony Bennett,pop,6,6,1
+Tool,rock,1,1,1
+Toots & The Maytals,reggae,1,1,1
+Tori Kelly,gospel,5,5,1
+Train,pop,1,1,1
+Travis Greene,gospel,1,1,1
+Turnstile,rock,1,1,1
+Tye Tribbett,gospel,5,5,1
+Tyler Childers,country,1,1,1
+Usher,r&b,2,2,1
+Vampire Weekend,rock,1,1,1
+Victoria Monét,r&b,1,1,1
+Walker Hayes,country,1,1,1
+Weezer,rock,1,1,1
+Willie Nelson,pop,6,7,0.8571428571428571
+Willie Nelson,country,1,7,0.14285714285714285
+Wizkid,reggae,1,1,1
+Yolanda Adams,gospel,1,1,1
+Zac Brown Band,country,4,4,1
+Zacardi Cortez,gospel,1,1,1
+Zach Bryan,country,1,1,1
+Ziggy Marley,reggae,12,12,1
+boygenius,rock,1,1,1
+for KING & COUNTRY,gospel,1,1,1

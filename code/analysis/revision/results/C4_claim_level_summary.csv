@@ -1,0 +1,10 @@
+claim,status,implication
+Rap has highest descriptive MDD/MHD,Robust to artist balancing,"Both remain rank 1; differences are descriptive, not causal genre effects."
+Line-length adjustment attenuates raw Rap MDD advantage,Broadly robust,Raw positive contrasts become much smaller or negative at common lengths; no causal mediation interpretation.
+MDD genre×length interaction,Supported in Comment 4 A–D,"Both HC3/CR1 remain significant, but Comment 3 dependency-weighted aggregation weakened HC3 evidence; not universally robust across all estimands."
+Rap slope shallower than Rock,Supported here,Direction and corrected evidence retained; Comment 3 weighted aggregation weakens corrected evidence.
+Rap slope shallower than Country,Sensitivity-dependent,"Direction persists, but balanced estimates shrink to about −.031 and corrected evidence is lost."
+Rap−Pop MDD is negative at all common lengths,Requires revision,"At 8, balancing changes −.0314 to +.0064; all corrected comparisons are nonsignificant. At 9 remains negative with reduced magnitude."
+Adjusted Rap−Pop MHD is positively different,Magnitude/direction more stable than inference,"Estimate about .061–.070; A/C retain Bonferroni-six support, B/D do not. Comment 3 pooling also weakens evidence."
+Temporal adjustment explains changes,Little change under this proxy,C versus A and D versus B are close; nonsignificance does not establish absence of time effects or validate first-release dates.
+Clustering or weighting removes artist style,Unsupported,"Clustering addresses dependence; balancing limits frequency dominance but leaves identity, lyricist and selection confounding."

@@ -1,0 +1,15 @@
+genre,line_length,songs,distinct_artists,total_weight,within_central90,adequate_song_rule
+pop,8,19,13,7.4773809523809529,True,True
+pop,9,12,11,5.5888888888888877,True,True
+rock,8,14,13,8.4499999999999993,True,True
+rock,9,8,8,4.5666666666666664,True,True
+gospel,8,14,11,5.3507936507936513,True,True
+gospel,9,15,13,7.765079365079365,True,True
+r&b,8,14,11,5.6083333333333334,True,True
+r&b,9,15,12,6.0166666666666666,True,True
+rap,8,8,5,2.0455128205128208,True,True
+rap,9,15,11,6.215811965811965,True,True
+country,8,19,12,8.5463286713286735,True,True
+country,9,13,12,5.9030885780885773,True,True
+reggae,8,16,9,5.0595238095238102,True,True
+reggae,9,12,9,4.0221611721611721,True,True

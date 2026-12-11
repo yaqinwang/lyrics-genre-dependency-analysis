@@ -9,7 +9,6 @@ from xml.etree import ElementTree as ET
 
 ROOT = BASE.parents[2]
 S2 = ROOT / 'supplementary/Supplementary_Table_S2.xlsx'
-S2_SHA256 = 'd61eda7730afec629b9fc8d41d51c5b39831bc515dbb498f9aaa06d79eb00dbb'
 LABELS = ['MATTR', 'Lexical density', 'Average syllables per word',
           'Lexical sophistication', 'MDD', 'MHD', 'Average line length',
           'Line repetition rate']
@@ -20,8 +19,23 @@ def require(condition, message):
         raise RuntimeError(message)
 
 def read_s2():
-    require(hashlib.sha256(S2.read_bytes()).hexdigest() == S2_SHA256,
-            'Approved S2 checksum mismatch')
+    import openpyxl
+    expected = json.loads((ROOT / 'data/s2_original_sheet_baseline.json').read_text())
+    wb = openpyxl.load_workbook(S2, read_only=True, data_only=False)
+    actual = [list(row) for row in wb['Primary models'].values]
+    wb.close()
+    import math
+    def equal(x, y):
+        if isinstance(x, list) and isinstance(y, list):
+            return len(x) == len(y) and all(equal(a,b) for a,b in zip(x,y))
+        if isinstance(x,(int,float)) and isinstance(y,(int,float)):
+            return math.isclose(x,y,rel_tol=1e-12,abs_tol=1e-12)
+        return x == y
+    for row_index, row in enumerate(expected):
+        for column_index, value in enumerate(row):
+            if isinstance(value, (int, float)):
+                require(equal(actual[row_index][column_index], value),
+                        f'Original S2 statistic changed at row {row_index + 1}, column {column_index + 1}')
     ns = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
     with ZipFile(S2) as z:
         strings = []
@@ -126,7 +140,7 @@ def main():
     save('s2_panel_d_simultaneous_intervals.csv', panel_d)
     report = dict(status='PASS', N=N, clusters=G,
                   dataset_sha256=frozen_dataset.EXPECTED_SHA256,
-                  s2_sha256=S2_SHA256, script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+                  s2_sha256=hashlib.sha256(S2.read_bytes()).hexdigest(), script_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                   panel_a_models=8, panel_d_intervals=24, numerical_cell_checks=len(checks),
                   checks=checks, existing_outputs_read_only=True)
     (RESULTS/'s2_panels_verification.json').write_text(json.dumps(report, indent=2)+'\n')

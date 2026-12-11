@@ -1,0 +1,9 @@
+genre,N,tokenization_correct_count,tokenization_correct_percent,tokenization_correct_uncertain,overall_dependency_parse_acceptable_count,overall_dependency_parse_acceptable_percent,overall_dependency_parse_acceptable_uncertain,affects_MDD_count,affects_MDD_percent,affects_MDD_uncertain,affects_MHD_count,affects_MHD_percent,affects_MHD_uncertain
+overall,140,140,100.0,0,116,82.85714285714286,2,129,92.14285714285714,2,125,89.28571428571429,2
+pop,20,20,100.0,0,16,80.0,0,18,90.0,0,17,85.0,0
+rock,20,20,100.0,0,18,90.0,0,20,100.0,0,20,100.0,0
+gospel,20,20,100.0,0,15,75.0,1,17,85.0,0,18,90.0,0
+r&b,20,20,100.0,0,20,100.0,0,20,100.0,0,20,100.0,0
+rap,20,20,100.0,0,15,75.0,0,19,95.0,0,19,95.0,0
+country,20,20,100.0,0,17,85.0,0,20,100.0,0,17,85.0,0
+reggae,20,20,100.0,0,15,75.0,1,15,75.0,2,14,70.0,2

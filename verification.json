@@ -1,0 +1,287 @@
+[
+  {
+    "check": "round1/games_howell_pairwise.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cluster_rap_contrasts.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cluster_vs_HC3_coefficients.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/descriptives_full.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cross_domain_correlations.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/pearson_p_matrix.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/anova_sensitivity_pair_comparison.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_coefficients.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/anova_omnibus.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/descriptives_manuscript_mean_SD.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/qq_coordinates.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cluster_genre_slopes.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/pearson_r_matrix.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/anova_residuals.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/artist_cluster_size_distribution.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cluster_coefficients.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/bonferroni_pairwise.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/artist_cluster_sizes.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_genre_slopes.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/variance_diagnostics.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_models.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/cluster_models.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/s2_panel_a_artist_clustered.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_rap_contrasts.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/artist_cluster_summary.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_model0_model1_comparison.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/s2_panel_d_simultaneous_intervals.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "round1/hc3_rap_attenuation.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_loadings.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_variance.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_scaling.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_genre_centroids.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_component_coefficients.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_validation.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_genre_score_distributions.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/figure_correlation_matrix.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "PCA/pca_song_scores.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "new/verified_models.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "new/balanced_additive_coefficients.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "adapter/models.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "adapter/effects.csv",
+    "pass": true,
+    "max_abs_difference": 0.0
+  },
+  {
+    "check": "S1/Corpus S1 original cells",
+    "pass": true
+  },
+  {
+    "check": "S1/Note original cells",
+    "pass": true
+  },
+  {
+    "check": "S2/S2 original cells",
+    "pass": true
+  },
+  {
+    "check": "S3/Pairwise Comparisons original cells",
+    "pass": true
+  },
+  {
+    "check": "S3/Correlation Analysis original cells",
+    "pass": true
+  },
+  {
+    "check": "S3 byte identical",
+    "pass": true
+  },
+  {
+    "check": "payload/S1/Artist distribution",
+    "pass": true
+  },
+  {
+    "check": "payload/S1/Ceremony year distribution",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/MDD slopes",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Predictions at 8 and 9",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Conditional pairs",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Slope comparisons",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Line exclusions",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Aggregation summary",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Aggregation models",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Artist and year models",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Artist and year Rap contrasts",
+    "pass": true
+  },
+  {
+    "check": "payload/S2/Revision notes",
+    "pass": true
+  },
+  {
+    "check": "payload/S4/Genre-level assessment",
+    "pass": true
+  },
+  {
+    "check": "payload/S4/Agreement and assessment notes",
+    "pass": true
+  }
+]

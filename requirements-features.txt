@@ -1,0 +1,4 @@
+-r requirements.txt
+pronouncing==0.2.0
+cmudict==1.1.1
+setuptools==80.9.0

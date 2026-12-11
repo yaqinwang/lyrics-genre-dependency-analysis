@@ -1,0 +1,232 @@
+primary_artist,songs,song_weight,total_weight,error_from_one,passed
+21 Savage,1,1,1,0,True
+Adele,9,0.1111111111111111,1,0,True
+Alabama Shakes,1,1,1,0,True
+Anderson .Paak,1,1,1,0,True
+Anthony Brown & group therAPy,1,1,1,0,True
+Ariana Grande,2,0.5,1,0,True
+Ashley McBryde,1,1,1,0,True
+Baby Keem,1,1,1,0,True
+Beck,3,0.33333333333333331,1,0,True
+Beenie Man,1,1,1,0,True
+Beres Hammond,3,0.33333333333333331,1,0,True
+Beyoncé,10,0.10000000000000001,1,0,True
+Big Thief,1,1,1,0,True
+Billie Eilish,4,0.25,1,0,True
+Black Sabbath,1,1,1,0,True
+Bloody Civilian,1,1,1,0,True
+Brandi Carlile,2,0.5,1,0,True
+Brandy Clark,1,1,1,0,True
+Brittany Howard,2,0.5,1,0,True
+Bruno Mars,8,0.125,1,0,True
+Buju Banton,7,0.14285714285714285,1,0,True
+Cage the Elephant,4,0.25,1,0,True
+Cardi B,5,0.20000000000000001,1,0,True
+Carrie Underwood,4,0.25,1,0,True
+CeCe Winans,7,0.14285714285714285,1,0,True
+Chance the Rapper,6,0.16666666666666666,1,0,True
+Chappell Roan,1,1,1,0,True
+Charli xcx,1,1,1,0,True
+Childish Gambino,1,1,1,0,True
+Chris Brown,2,0.5,1,0,True
+Chris Cornell,2,0.5,1,0,True
+Chris Stapleton,11,0.090909090909090912,1,0,True
+Coco Jones,2,0.5,1,0,True
+Cody Johnson,1,1,1,0,True
+Cordae,1,1,1,0,True
+D'Angelo and The Vanguard,5,0.20000000000000001,1,0,True
+DJ Khaled,1,1,1,0,True
+DMX,1,1,1,0,True
+DOE,1,1,1,0,True
+DaBaby,2,0.5,1,0,True
+Daft Punk,1,1,1,0,True
+Damian Marley,5,0.20000000000000001,1,0,True
+Dan + Shay,2,0.5,1,0,True
+Daniel Caesar,2,0.5,1,0,True
+Dante Bowe,2,0.5,1,0,True
+Darius Rucker,1,1,1,0,True
+David Bowie,3,0.33333333333333331,1,0,True
+Doja Cat,4,0.25,1,0,True
+Drake,9,0.1111111111111111,1,0,True
+Dua Lipa,1,1,1,0,True
+Ed Sheeran,5,0.20000000000000001,1,0,True
+Elevation Worship,1,1,1,0,True
+Ella Mai,1,1,1,0,True
+Emily King,1,1,1,0,True
+Eminem,8,0.125,1,0,True
+Eric Church,1,1,1,0,True
+Erica Campbell,4,0.25,1,0,True
+Etana,1,1,1,0,True
+Fiona Apple,1,1,1,0,True
+Foo Fighters,3,0.33333333333333331,1,0,True
+Francesca Battistelli,1,1,1,0,True
+Frank Ocean,5,0.20000000000000001,1,0,True
+Future,2,0.5,1,0,True
+GIVĒON,1,1,1,0,True
+Gary Clark Jr.,1,1,1,0,True
+Glen Campbell,1,1,1,0,True
+GloRilla,1,1,1,0,True
+Gloria Gaynor,1,1,1,0,True
+Gotye,1,1,1,0,True
+Gramps Morgan,1,1,1,0,True
+Green Day,1,1,1,0,True
+Greta Van Fleet,7,0.14285714285714285,1,0,True
+Gunna,1,1,1,0,True
+H.E.R.,8,0.125,1,0,True
+Halestorm,1,1,1,0,True
+Halle,1,1,1,0,True
+Harry Styles,2,0.5,1,0,True
+High on Fire,1,1,1,0,True
+Hillary Scott & The Scott Family,4,0.25,1,0,True
+IDLES,1,1,1,0,True
+Imagine Dragons,1,1,1,0,True
+Ingrid Andress,1,1,1,0,True
+Israel & New Breed,1,1,1,0,True
+J. Cole,1,1,1,0,True
+JAY-Z,5,0.20000000000000001,1,0,True
+Jack Harlow,1,1,1,0,True
+Jay Rock,1,1,1,0,True
+Jazmine Sullivan,2,0.5,1,0,True
+Jelly Roll,1,1,1,0,True
+Jesse Royal,1,1,1,0,True
+Jessie Reyez,1,1,1,0,True
+Jimmy Cliff,4,0.25,1,0,True
+Joey + Rory,3,0.33333333333333331,1,0,True
+Jonathan McReynolds,1,1,1,0,True
+Julian Marley,2,0.5,1,0,True
+Justin Bieber,2,0.5,1,0,True
+Justin Timberlake,1,1,1,0,True
+KALEO,1,1,1,0,True
+Kabaka Pyramid,2,0.5,1,0,True
+Kacey Musgraves,13,0.076923076923076927,1,0,True
+Kanye West,3,0.33333333333333331,1,0,True
+Kehlani,1,1,1,0,True
+Kelly Clarkson,3,0.33333333333333331,1,0,True
+Kendrick Lamar,13,0.076923076923076927,1,0,True
+Khalia,1,1,1,0,True
+Killer Mike,1,1,1,0,True
+Kings of Leon,1,1,1,0,True
+Kirk Franklin,9,0.1111111111111111,1,0,True
+Koryn Hawthorne,1,1,1,0,True
+Lady Gaga,4,0.25,1,0,True
+Lauren Daigle,4,0.25,1,0,True
+Lecrae,3,0.33333333333333331,1,0,True
+Led Zeppelin,1,1,1,0,True
+Leon Bridges,1,1,1,0,True
+Leonard Cohen,2,0.5,1,0,True
+Lil Baby,1,1,1,0,True
+Lil Uzi Vert,1,1,1,0,True
+Little Big Town,3,0.33333333333333331,1,0,True
+Lizzo,2,0.5,1,0,True
+Lorde,1,1,1,0,True
+Lucky Daye,1,1,1,0,True
+Luke Combs,1,1,1,0,True
+Macklemore,4,0.25,1,0,True
+Mammoth WVH,1,1,1,0,True
+Mandisa,4,0.25,1,0,True
+Maren Morris,4,0.25,1,0,True
+Mark Ronson,1,1,1,0,True
+Mary J. Blige,1,1,1,0,True
+Mary Mary,1,1,1,0,True
+Mastodon,1,1,1,0,True
+Maxi Priest,1,1,1,0,True
+Maxwell,1,1,1,0,True
+Megadeth,5,0.20000000000000001,1,0,True
+Megan Thee Stallion,1,1,1,0,True
+Melvin Crispell III,2,0.5,1,0,True
+Mickey Guyton,1,1,1,0,True
+Miguel,1,1,1,0,True
+Miley Cyrus,1,1,1,0,True
+Miranda Lambert,8,0.125,1,0,True
+Morgan Heritage,5,0.20000000000000001,1,0,True
+Morgan Wallen,1,1,1,0,True
+Muni Long,2,0.5,1,0,True
+Muse,4,0.25,1,0,True
+Nicki Minaj,1,1,1,0,True
+Nipsey Hussle,1,1,1,0,True
+Old Dominion,1,1,1,0,True
+Olivia Rodrigo,3,0.33333333333333331,1,0,True
+Original Koffee,2,0.5,1,0,True
+Ozzy Osbourne,1,1,1,0,True
+PJ Morton,4,0.25,1,0,True
+Paul McCartney,1,1,1,0,True
+Pearl Jam,1,1,1,0,True
+Pentatonix,1,1,1,0,True
+Phoebe Bridgers,1,1,1,0,True
+Portugal. The Man,1,1,1,0,True
+Post Malone,1,1,1,0,True
+Protoje,1,1,1,0,True
+Queens of the Stone Age,1,1,1,0,True
+Rapsody,1,1,1,0,True
+Red Hot Chili Peppers,1,1,1,0,True
+Rick Ross,1,1,1,0,True
+Ricky Dillard,1,1,1,0,True
+Rihanna,3,0.33333333333333331,1,0,True
+Robert Glasper,2,0.5,1,0,True
+Robert Glasper Experiment,1,1,1,0,True
+Roddy Ricch,1,1,1,0,True
+Rodney Jerkins,1,1,1,0,True
+SOJA,1,1,1,0,True
+SZA,3,0.33333333333333331,1,0,True
+Sabrina Carpenter,1,1,1,0,True
+Sam Smith,4,0.25,1,0,True
+Saweetie,1,1,1,0,True
+Sean Paul,6,0.16666666666666666,1,0,True
+Shaboozey,1,1,1,0,True
+Shaggy,1,1,1,0,True
+Silk Sonic,1,1,1,0,True
+Skip Marley,2,0.5,1,0,True
+Smokie Norful,1,1,1,0,True
+Snoop Lion,3,0.33333333333333331,1,0,True
+Solange,1,1,1,0,True
+St. Vincent,2,0.5,1,0,True
+Stanley Brown,1,1,1,0,True
+Steel Pulse,2,0.5,1,0,True
+Stephen Marley,5,0.20000000000000001,1,0,True
+Steve Lacy,1,1,1,0,True
+Sting,4,0.25,1,0,True
+Sturgill Simpson,5,0.20000000000000001,1,0,True
+Tame Impala,1,1,1,0,True
+Tamela Mann,1,1,1,0,True
+Tanya Tucker,1,1,1,0,True
+Tasha Cobbs Leonard,1,1,1,0,True
+Taylor Swift,8,0.125,1,0,True
+Tems,1,1,1,0,True
+The 1975,1,1,1,0,True
+The Band Perry,1,1,1,0,True
+The Beatles,1,1,1,0,True
+The Black Keys,6,0.16666666666666666,1,0,True
+The Carters,4,0.25,1,0,True
+The Civil Wars,1,1,1,0,True
+The Highwomen,1,1,1,0,True
+The Wailers,1,1,1,0,True
+The War on Drugs,5,0.20000000000000001,1,0,True
+The Weeknd,8,0.125,1,0,True
+Thomas Rhett,1,1,1,0,True
+Tiana Major9,1,1,1,0,True
+Tim McGraw,1,1,1,0,True
+TobyMac,7,0.14285714285714285,1,0,True
+Toni Braxton,3,0.33333333333333331,1,0,True
+Tony Bennett,6,0.16666666666666666,1,0,True
+Tool,1,1,1,0,True
+Toots & The Maytals,1,1,1,0,True
+Tori Kelly,5,0.20000000000000001,1,0,True
+Train,1,1,1,0,True
+Travis Greene,1,1,1,0,True
+Turnstile,1,1,1,0,True
+Tye Tribbett,5,0.20000000000000001,1,0,True
+Tyler Childers,1,1,1,0,True
+Usher,2,0.5,1,0,True
+Vampire Weekend,1,1,1,0,True
+Victoria Monét,1,1,1,0,True
+Walker Hayes,1,1,1,0,True
+Weezer,1,1,1,0,True
+Willie Nelson,7,0.14285714285714285,1,0,True
+Wizkid,1,1,1,0,True
+Yolanda Adams,1,1,1,0,True
+Zac Brown Band,4,0.25,1,0,True
+Zacardi Cortez,1,1,1,0,True
+Zach Bryan,1,1,1,0,True
+Ziggy Marley,12,0.083333333333333329,1,0,True
+boygenius,1,1,1,0,True
+for KING & COUNTRY,1,1,1,0,True

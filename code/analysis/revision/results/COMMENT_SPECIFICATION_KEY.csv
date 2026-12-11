@@ -1,0 +1,10 @@
+comment,source_label,descriptive_specification
+Comment 3,A,Equal-line outcome; all-line length
+Comment 3,B,Pooled-observation outcome; all-line length
+Comment 3,C,Equal-line outcome; eligible-line length
+Comment 3,D,Pooled-observation outcome; eligible-line length
+Comment 4,A,Song-weighted; no year
+Comment 4,B,Artist-balanced; no year
+Comment 4,C,Song-weighted; ceremony year
+Comment 4,D,Artist-balanced; ceremony year
+Comment 4,period,Song-weighted; ceremony periods

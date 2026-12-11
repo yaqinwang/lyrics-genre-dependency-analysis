@@ -1,6 +1,6 @@
 {
   "stage": "02_anova_posthoc",
-  "completed_utc": "2026-10-06T10:15:39.031883+00:00",
+  "completed_utc": "2026-12-11T12:23:09.644580+00:00",
   "input": "data/final_analysis_dataset_public.csv",
   "input_sha256": "8bd4009cd2c2f6136e2b99ebb21cd496399b9b899a553f2acec0b78aeba9f963",
   "verified_loader": "frozen_dataset.load_rows (manifest + pinned hash)",
@@ -17,9 +17,10 @@
     "01_descriptives.py": "1867a88540545c7c7e28d9fbcd9f0b904e82d32406a863665e0c45087023d89f",
     "02_anova_posthoc.py": "bbbbe2965a82fa032c3e5e3bb197762e802f48089892f0e2bb0a253cf6ef4a9f",
     "03_correlations.py": "169557dbfaacff8178002bdfde76359862b0995d6399ee52b80590a3cdc7cba9",
-    "05_artist_cluster_robustness.py": "f9d6fbcb6e61d90f8c5285a4db17ed99caa1de71109a9a48891185319e6a1339",
+    "05_artist_cluster_robustness.py": "5ee710908cb5b5f7a31dd9a6bb804920c0d195328605bb210582c89deb13702c",
     "common.py": "3a9412d63b171cb8f2b864d530436561c228e5f987d8e0c1767a3acc2d9cbf79",
-    "04_line_length_robustness.py": "2a0059fa54f503e0a67f0d3e57f954ff471739ab482156d62eba423ce44809b7"
+    "04_line_length_robustness.py": "2a0059fa54f503e0a67f0d3e57f954ff471739ab482156d62eba423ce44809b7",
+    "06_verify_s2_panels.py": "992e4fb302fdde97b61ef459fccac204b860877410f6242ef308aadd86d31d89"
   },
   "notes": {
     "primary": "classical one-way ANOVA; eta2=SSbetween/SStotal",

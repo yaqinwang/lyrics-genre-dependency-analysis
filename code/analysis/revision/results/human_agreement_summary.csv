@@ -1,0 +1,7 @@
+dimension,N,agreements,disagreements,agreement_percent,kappa,Yes / Yes,Yes / No,Yes / Uncertain,No / Yes,No / No,No / Uncertain,Uncertain / Yes,Uncertain / No,Uncertain / Uncertain
+tokenization_correct,140,139,1,99.28571428571429,0.0,139,1,0,0,0,0,0,0,0
+overall_dependency_parse_acceptable,140,133,7,95.0,0.806017418844022,116,0,0,5,17,0,1,1,0
+any_head_error,140,135,5,96.42857142857143,0.828263002944063,14,2,0,3,121,0,0,0,0
+any_relation_error,140,135,5,96.42857142857143,0.9189814814814815,42,2,0,1,93,0,1,1,0
+affects_MDD,140,131,9,93.57142857142857,0.6227544910179642,8,1,0,6,123,0,1,1,0
+affects_MHD,140,131,9,93.57142857142857,0.6853146853146853,11,2,0,5,120,0,1,1,0
