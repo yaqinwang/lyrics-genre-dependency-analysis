@@ -18,6 +18,8 @@ def require(condition, message):
     if not condition:
         raise RuntimeError(message)
 
+PANEL_D_TITLE = "Panel D. Adjusted Rap contrasts from M1"
+
 def read_s2():
     import openpyxl
     expected = json.loads((ROOT / 'data/s2_original_sheet_baseline.json').read_text())
@@ -31,11 +33,14 @@ def read_s2():
         if isinstance(x,(int,float)) and isinstance(y,(int,float)):
             return math.isclose(x,y,rel_tol=1e-12,abs_tol=1e-12)
         return x == y
+    expected_title = next(i for i, row in enumerate(expected) if row and row[0] == PANEL_D_TITLE)
+    actual_title = next(i for i, row in enumerate(actual) if row and row[0] == PANEL_D_TITLE)
     for row_index, row in enumerate(expected):
+        actual_row = row_index + (actual_title - expected_title if row_index > expected_title else 0)
         for column_index, value in enumerate(row):
             if isinstance(value, (int, float)):
-                require(equal(actual[row_index][column_index], value),
-                        f'Original S2 statistic changed at row {row_index + 1}, column {column_index + 1}')
+                require(equal(actual[actual_row][column_index], value),
+                        f'Original S2 statistic changed at row {actual_row + 1}, column {column_index + 1}')
     ns = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
     with ZipFile(S2) as z:
         strings = []
@@ -58,10 +63,10 @@ def read_s2():
             else:
                 continue
             cells[c.attrib['r']] = value
-    return cells
+    return cells, actual_title + 4
 
 def main():
-    cells = read_s2()
+    cells, panel_d_first_row = read_s2()
     df = load()  # verifies the public frozen v1.1 dataset and integrity manifest
     N, G = len(df), df.primary_artist.nunique()
     require((N, G) == (561, 231), 'Unexpected sample or artist-cluster count')
@@ -114,7 +119,7 @@ def main():
                     'Expected exactly six Rap contrasts per family')
             critical = stats.t.ppf(1-.05/(2*6), dof)
             for i, genre in enumerate(others):
-                row = 41 + (6 if outcome == 'MHD' else 0) + i
+                row = panel_d_first_row + (6 if outcome == 'MHD' else 0) + i
                 require(cells[f'A{row}'] == outcome and
                         cells[f'B{row}'] == 'Rap − '+{'r&b':'R&B'}.get(genre, genre.title()),
                         'Unexpected Panel D row label')
