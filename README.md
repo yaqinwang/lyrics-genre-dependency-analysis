@@ -1,49 +1,68 @@
-# Song lyrics: reproducibility package — second-round revision
+# Linguistic variation across song genres
 
-561 songs, seven genres. The canonical frozen v1.1 SHA-256 is 7b1bf2f3df4a90b64af5cfa31c01944762c14fcf434fbf00218367c4b9db1f26. Copyrighted lyrics, full parsed texts, internal canonical provenance and private annotation records are excluded. The public dataset is an unchanged 15-column projection (SHA-256 8bd4009cd2c2f6136e2b99ebb21cd496399b9b899a553f2acec0b78aeba9f963). Titles are displayed using data/display_title_corrections.csv or S1; historical song IDs remain unchanged join keys.
+This repository accompanies a study of eight lexical, dependency-based, and structural measures in 561 songs across seven genres: Pop, Rock, Gospel, R&B, Rap, Country, and Reggae. It provides song-level analytical data, analysis code, figures, and supplementary tables for interpreting and reproducing the reported genre comparisons.
 
-## Supplementary materials
-- S1: original inventory, artist distribution/concentration and Grammy ceremony-year summaries. Ceremony year is not release year.
-- S2: original validated sheet plus MDD slopes, predictions at 8/9 tokens, complete conditional/slope comparisons, combined line exclusions and sensitivity summaries. Artist and year models includes verified artist-balanced additive M1 omnibus tests and Rap–Pop contrasts; Aggregation models includes the specified single-song influence diagnostic and estimator-specific MHD tests. These are sensitivity/diagnostic rows, not replacements for primary results.
-- S3: original raw pairwise comparisons and correlations, unchanged.
-- S4: exactly two aggregate sheets: genre-level assessment based on the first annotator’s original judgments and three-category inter-annotator agreement.
+## Repository contents and supplementary materials
 
-Primary MDD uses genre-by-length interaction; M1 common-slope contrasts are a separate summary. MHD additive is the designated primary specification, without claiming uniformly absent interaction. Equal eligible-line outcomes and all-nonempty-line length remain canonical. Pooling, eligible-line covariates, artist balancing and ceremony-year adjustment are sensitivity analyses. Diagnostic omission of 7.7.1 does not remove it from any canonical input: original source and analytical files have identical line breaks, but source transcription accuracy is unverified.
+- `data/`: public analytical dataset (`final_analysis_dataset_public.csv`), song inventory, display-title corrections, and sensitivity-analysis inputs. Historical song IDs remain the join keys.
+- `code/`: statistical analyses, feature-extraction modules (`features/`), figure scripts (`figures/`), and revision analyses with saved results (`analysis/`).
+- `figures/`: publication figures.
+- `supplementary/`: the four workbooks listed below, named `Supplementary_Table_S1.xlsx` through `Supplementary_Table_S4.xlsx`.
+- `requirements.txt`: statistical dependencies; `requirements-features.txt`: optional feature-extraction dependencies.
 
-## Supplementary index
-
-| Location | Manuscript evidence |
+| Table | Contents and manuscript correspondence |
 |---|---|
-| S1, corpus inventory and distributions | Corpus selection in §3.1 and artist and ceremony-year sensitivity in the Discussion |
-| S2, Primary models (A–D) | Regression methods and results in §§3.4 and 4.2, including M1 Rap contrasts |
-| S2, MDD interaction (E–H) | §4.2 slopes and conditional comparisons at 8 and 9 tokens |
-| S2, Aggregation sensitivity (I–K) | §3.3 line eligibility and footnotes 7–8 on exclusions and aggregation |
-| S2, Artist and temporal sensitivity (L–N) | §4.2 and §5.1 artist and ceremony-year sensitivity |
-| S2, Additional diagnostics (O–P) | §4.2 Reggae influence and MHD interaction sensitivity |
-| S3 | Original pairwise comparisons and correlations |
-| S4 | §3.3 manual parsing assessment and agreement |
+| S1 | Song inventory, artist distribution and concentration, and Grammy ceremony-year summaries; corpus composition (§3.1) and artist and temporal sensitivity (footnote 8). |
+| S2 | Primary models (A–D; §§3.4 and 4.2); MDD slopes and conditional comparisons at 8 and 9 tokens (E–H; §4.2); line eligibility and aggregation sensitivity (I–K; §3.3 and footnotes 7–8); artist and temporal sensitivity (L–N; §§4.2 and 5.1); and influence and MHD diagnostics (O–P; §4.2). |
+| S3 | Pairwise genre comparisons and correlations supporting the reported results. |
+| S4 | Two aggregate sheets covering genre-level manual parsing assessment and inter-annotator agreement (§3.3). |
+
+## Linguistic measures
+
+CoreNLP uses newline-only splitting and basic dependencies. Fragments are not completed, and sentences on the same line remain one parsing unit. Structural measures retain punctuation and split clitics; lengths are measured in parsed tokens rather than whitespace-delimited words.
+
+| Measure | Operational definition |
+|---|---|
+| Lexical diversity (MATTR) | Mean type–token ratio over 50-token windows of lowercased tokens containing alphabetic characters, including retained clitics; whole-text TTR for texts of 50 tokens or fewer. |
+| Lexical density | Proportion of retained lexical tokens tagged with Penn NN/VB/JJ/RB prefixes. Tagged auxiliaries and copulas may count; MD modals do not. |
+| Lexical sophistication | Proportion of content-token lemmas outside the set derived from the first 5,000 COCA rows, without POS-matched reference lookup. |
+| Average word length | Mean syllables per retained lexical token, using lowercase ASCII a–z normalization, the first CMU pronunciation, a heuristic fallback, and a minimum of one syllable per retained token. |
+| Mean dependency distance (MDD) | Mean absolute head–dependent token distance, excluding head=0 arcs, calculated per eligible line and then averaged equally across lines within a song. |
+| Mean hierarchical distance (MHD) | Mean positive root-reaching depth, excluding root depth zero, calculated per eligible line and then averaged equally across lines within a song. |
+| Average line length | Mean parsed-token count across all nonempty lines, including punctuation and singleton lines. |
+| Line repetition rate | Percentage of nonempty lines that repeat an earlier lowercased token sequence, including punctuation; first occurrences are excluded from the repetition count. |
+
+MDD and MHD exclude the same 363 singleton lines out of 30,340 lines (1.20%). Pooled aggregation and alternative line-length covariates are sensitivity analyses rather than replacements for the primary definitions.
 
 ## Reproduction
-Python 3.12.14 was the original analysis version. Install statistical dependencies with `python -m pip install -r requirements.txt`, then run `python -B code/reproduce_all.py` from repository root. Outputs are written within analysis result/regenerated directories and reproduced_figures; publication tables and data are not regenerated. Use a disposable checkout to preserve supplied reference outputs. See TEST_STATUS.md for actual staging execution and numerical comparisons.
 
-Level 2 uses code/reproduce.py for original analyses, PCA and Figures 2–5. The S2 verifier compares the original numeric cells on Primary models with data/s2_original_sheet_baseline.json (numerical tolerance 1e-12), then verifies original Panel A/D numerical cells. Extended workbook file hashes are separate and are not expected to match the old file.
+The original analysis used Python 3.12.14. In a separate working copy, create a virtual environment and run the following from the repository root:
 
-Level 3 runs code/analysis/revision/reproduce_revision.py, reproduce_verified_diagnostics.py and verify_manual_summary.py. These reproduce continuous-year regression specifications, aggregation/scope, artist weights, primary interaction predictions/contrasts, added additive models, specified influence and MHD diagnostics, and aggregate human kappa. Saved full-precision results are in revision/results. Period models, some supplementary diagnostics and complete table construction are retained as validated results but not fully regenerated by this public runner. Do not equate retained outputs with executed checks.
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python -B code/reproduce_all.py
+```
 
-Level 1 is conditional, not end-to-end executable from this package. Feature modules and parser.properties are supplied; independently licensed exact lyric versions, preprocessing decisions, CoreNLP 4.5.9/Java 21.0.6/models and the COCA list are required. No canonical features are rebuilt here. Optional requirements-features.txt includes historical pronouncing/setuptools versions; source-build/setuptools issues were reported in another environment and a clean installation has not been certified here. They are unnecessary for Levels 2–3. COCA reference: https://github.com/brucewlee/COCA-WordFrequency ; verify SHA-256 2040bed6fed190942f0b3d4fb96877d4a9837a7ece8172da51c24920c52a71d8. Redistribution permission is not established.
+The runner executes `code/reproduce.py` for the original analyses, PCA, and Figures 2–5, followed by three scripts in `code/analysis/revision/`: `reproduce_revision.py`, `reproduce_verified_diagnostics.py`, and `verify_manual_summary.py`. These cover revision regressions, aggregation and artist-weight sensitivity, interaction predictions and contrasts, selected diagnostics, and aggregate inter-annotator agreement. Outputs are written within analysis result directories and `reproduced_figures/`; use a separate working copy to preserve supplied reference outputs. The runner does not regenerate the publication workbooks or input data. Period models, some supplementary diagnostics, and complete table construction are not fully regenerated by this runner. Numerical and rendering differences may occur across software environments.
 
-## Operational definitions
-CoreNLP uses newline-only splitting and basicDependencies. Fragments are not completed; same-line sentences stay one parsing unit. MATTR uses lowercased alphabetic-containing parsed tokens, including retained clitics, with window 50 and whole-text TTR for <=50 tokens. Lexical density uses Penn NN/VB/JJ/RB prefixes: tagged auxiliaries/copulas may count, MD modals do not. Syllables use lowercase ASCII a–z normalization, first CMU pronunciation, heuristic fallback and final minimum one per retained token. Sophistication is token-based, using content-token lemmas outside the set derived from the first 5,000 COCA rows, without POS-matched reference lookup; orthographic variants can count as outside-list, without a quantified genre-specific effect.
+End-to-end feature extraction from lyrics has not been reproduced from the public package. The supplied modules require independently licensed exact lyric versions, preprocessing decisions, CoreNLP 4.5.9 with its models, Java 21.0.6, and the COCA reference list. Optional feature-extraction dependencies are listed in `requirements-features.txt`; they are not required to reproduce analyses from the supplied data. Feature definitions and supplied analytical values are not rebuilt by the reproduction runner.
 
-Structural measures retain punctuation and split clitics. MDD excludes head=0 arcs; MHD excludes root depth zero and averages positive root-reaching depths. Original song outcomes average eligible line means equally; pooled sensitivity averages eligible distances/depths. Both exclude the same 363 singleton lines of 30,340 (1.20%). Average line length uses all nonempty blocks including punctuation and singleton lines. Repetition counts extra occurrences of lowercased token sequences, including punctuation. Units are tokens, not whitespace words.
+## Methodological notes
 
-## Inference and assessment
-HC3 and exact-primary-artist CR1 are separate covariance estimators; CR1 has 231 clusters, finite correction G/(G−1)*(N−1)/(N−k), df=230. Pointwise new CIs are distinct from original simultaneous Panel D intervals. Conditional pairs use Bonferroni 21 per point; 42 across 8/9 is sensitivity; slope comparisons use 21. Rap-only six-comparison families are separate. Points 8/9 pass central-90% and >=5 songs within +/-0.5 tokens support checks; Rap has only eight nearby songs at 8. This implemented rule is not claimed as preregistration.
+Primary MDD inference includes a genre-by-line-length interaction; common-slope additive contrasts provide a separate summary. The designated primary MHD model is additive, with interaction assessed as a sensitivity analysis. HC3 and primary-artist-clustered CR1 inference are reported separately. Conditional comparisons and slope comparisons use Bonferroni adjustments within their stated families; pointwise conditional intervals differ from simultaneous primary-model intervals. Full specifications and results are provided in S2 and the analysis code.
 
-S4 retains all 140 lines from 140 distinct songs, 20 per genre, in first-human denominators. Uncertain is not favorable. All six agreement dimensions retain Yes/No/Uncertain nominal categories (140 pairs); acceptability kappa=.8060. Suggestions were visible in the workbooks; actual consultation and independent/blinded completion are unverified. Five parser/POS fields differ in the returned second workbook, so identical displayed parses cannot be established. These conditions can influence agreement; their numerical effect is unknown. Qualitative impact judgments are not numerical comparisons with approved corrected trees. No private records or AI suggestion columns are published.
+Supplementary Table S4 presents the manual assessment of 140 lyrical lines from 140 distinct songs (20 per genre). Genre-level results are based on the first annotator’s judgments, with uncertain cases not counted as favorable. Inter-annotator agreement was calculated using three nominal categories (Yes, No, and Uncertain). The potential effects of parsing errors on MDD and MHD were assessed qualitatively.
 
-Artist-balanced additive MDD lacks omnibus statistical support (HC3 p=.333, CR1 p=.310); this is not evidence that genre differences are absent. MHD inference depends on estimator. See S2 and computational outputs for exact values. Clustering/balancing does not establish causal genre effects; ceremony year is a proxy. The corpus is a purposive Grammy-based sample.
+Assessment independence and blinding could not be confirmed, and five parser/POS fields differed between the returned workbooks. These conditions may have affected inter-annotator agreement.
 
-Generative AI assisted coding, checking and editing. Results require author interpretation and responsibility. No universal byte-identical figure claim is made: report actual numerical tolerances or pixel comparisons and tested environments. Historical verification records describe their specific runs only. Citation/license remain subject to author decisions.
+The corpus consists of Grammy-recognized songs. Sensitivity analyses examine alternative aggregation methods, artist balancing, temporal adjustment using Grammy ceremony year, and influential observations. Detailed results are provided in Supplementary Table S2.
 
-Historical REPRODUCTION_VERIFICATION.json and anchor_verification.json describe the prior validated release. Current staging execution and preservation checks are documented in TEST_STATUS.md and verification.json.
+## AI use
+
+Generative AI tools assisted with code development, statistical checking, and language editing. AI-generated suggestions were available during manual assessment. The authors take full responsibility for the analyses and their interpretation.
+
+## Data availability and copyright
+
+The public dataset contains song-level analytical values and metadata. Copyrighted lyrics, full parsed texts, internal provenance records, and private annotation records are not distributed. Reproducing feature extraction requires obtaining the relevant materials and permissions independently. The COCA list used for lexical sophistication is available from the [COCA word-frequency reference repository](https://github.com/brucewlee/COCA-WordFrequency); it is not redistributed here because redistribution permission has not been established.
