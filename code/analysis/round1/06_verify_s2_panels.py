@@ -35,12 +35,20 @@ def read_s2():
         return x == y
     expected_title = next(i for i, row in enumerate(expected) if row and row[0] == PANEL_D_TITLE)
     actual_title = next(i for i, row in enumerate(actual) if row and row[0] == PANEL_D_TITLE)
+    panel_c_header = next(i for i, row in enumerate(actual)
+                          if row[:3] == ['Measure', 'Covariance estimator', 'Interaction F'])
     for row_index, row in enumerate(expected):
         actual_row = row_index + (actual_title - expected_title if row_index > expected_title else 0)
         for column_index, value in enumerate(row):
             if isinstance(value, (int, float)):
-                require(equal(actual[actual_row][column_index], value),
-                        f'Original S2 statistic changed at row {actual_row + 1}, column {column_index + 1}')
+                # Original Panel C's HC3 rows gained an explicit covariance column.
+                if row_index in (33, 34):
+                    target_row, target_col = panel_c_header + row_index - 32, column_index + 1
+                    require(actual[target_row][:2] == [row[0], 'HC3'], 'Unexpected Panel C row')
+                else:
+                    target_row, target_col = actual_row, column_index
+                require(equal(actual[target_row][target_col], value),
+                        f'Original S2 statistic changed at row {target_row + 1}, column {target_col + 1}')
     ns = {'s': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
     with ZipFile(S2) as z:
         strings = []
